@@ -1,7 +1,7 @@
 
 
 # 💫 About Me:
-🔭 I’m currently working on: Dependency Resolver, a Python CLI diagnostic tool that traverses dependency graphs to detect and resolve transitive package version conflicts before environment setup.<br>👯 I’m looking to collaborate on: Open-source Python developer tooling, CLI utilities, and AI/LLM data extraction workflows.<br><br>🤝 I’m looking for help with: Scaling backend architectures, CI/CD automation with GitHub Actions, and systems-level performance optimization.<br><br>🌱 I’m currently learning: Advanced backend system design, low-level systems programming, and scalable API engineering.<br><br>💬 Ask me about: Python, Data Structures & Algorithms (215+ problems solved; 1430 LeetCode rating), SQL/MongoDB, and building CLI diagnostic tools like Dependency Resolver and Cell Saver.<br><br>⚡ Fun fact: I built Cell Saver just so I wouldn't have to squint through giant, unformatted Windows battery HTML reports ever again.
+Coding obsessively. Building with joy.
 
 
 ## 🌐 Socials:
